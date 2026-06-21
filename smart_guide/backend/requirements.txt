@@ -1,0 +1,16 @@
+# 灵境智游 - 后端依赖
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.2
+python-jose[cryptography]==3.3.0
+httpx==0.25.2
+python-multipart==0.0.6
+aiofiles==23.2.1
+jieba==0.42.1
+python-docx==1.1.0
+openpyxl==3.1.2
+python-dotenv==1.0.0
+PyJWT==2.8.0
+edge-tts>=6.1.0
+faster-whisper>=1.0.0
